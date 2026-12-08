@@ -1,6 +1,6 @@
 ---
 title: "Dockerizing a Next.js App the Right Way"
-description: "Multi-stage builds, standalone output, non-root users, and health checks — a production Docker setup for Next.js that won't embarrass you."
+description: "Multi-stage builds, standalone output, non-root users, and health checks - a production Docker setup for Next.js that won't embarrass you."
 date: "2024-09-20"
 tags: ["Docker", "Next.js", "DevOps"]
 ---
@@ -66,10 +66,10 @@ Running as root inside containers is a security anti-pattern. If your app is com
 
 ## Layer Caching Strategy
 
-Notice `COPY package.json package-lock.json ./` before `COPY . .` — this means Docker only re-runs `npm ci` when your dependencies change, not every code change. A build that used to take 3 minutes drops to 20 seconds on code-only changes.
+Notice `COPY package.json package-lock.json ./` before `COPY . .` - this means Docker only re-runs `npm ci` when your dependencies change, not every code change. A build that used to take 3 minutes drops to 20 seconds on code-only changes.
 
 ## Health Check
 
-The `/api/health` endpoint returns `{ status: "ok" }`. Docker uses this to know when your container is truly ready — not just that the process started, but that it's serving traffic.
+The `/api/health` endpoint returns `{ status: "ok" }`. Docker uses this to know when your container is truly ready - not just that the process started, but that it's serving traffic.
 
 This is what separates a container that just runs from one that's production-observable.

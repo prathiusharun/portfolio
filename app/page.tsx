@@ -13,7 +13,7 @@ export default function Page() {
       <Section
         id="services"
         eyebrow="What I build"
-        title="Web systems built around how your business actually works."
+        title="What I build for small businesses."
       >
         <div className="service-grid">
           <article className="service-item">
@@ -57,106 +57,50 @@ export default function Page() {
       <Section
         id="work"
         eyebrow="Selected work"
-        title="A few systems I've designed and built."
+        title="Real sites, running in production."
       >
         <Projects />
       </Section>
 
+
       <Section
-        id="proof"
-        eyebrow="Proof"
-        title="No client reviews yet. Here's what I can show you instead."
+        id="faq"
+        eyebrow="FAQ"
+        title="Common questions."
       >
-        <div className="proof-grid">
-          <article className="proof-item">
-            <span className="proof-number">01</span>
-            <h3>Engineering decisions</h3>
+        <div className="faq-list">
+          <details>
+            <summary>How much does a static website cost?</summary>
             <p>
-              I document why systems are designed the way they are, not just
-              what technologies were used.
+              Static websites start at a fixed base price depending on pages
+              and features. Contact me for a quote tailored to your project.
             </p>
-          </article>
-
-          <article className="proof-item">
-            <span className="proof-number">02</span>
-            <h3>Measured performance</h3>
+          </details>
+          <details>
+            <summary>How long does a project take?</summary>
             <p>
-              My projects include real performance measurements rather than
-              vague claims about being fast.
+              A typical static website takes 1-2 weeks from kickoff to launch,
+              depending on scope.
             </p>
-          </article>
-
-          <article className="proof-item">
-            <span className="proof-number">03</span>
-            <h3>Open source code</h3>
+          </details>
+          <details>
+            <summary>Do you work with clients remotely?</summary>
             <p>
-              You can inspect the actual implementation behind the projects
-              instead of taking a portfolio description on faith.
+              Yes. I work with clients across India remotely, with regular
+              updates over call and email.
             </p>
-          </article>
-
-          <article className="proof-item">
-            <span className="proof-number">04</span>
-            <h3>Public writing</h3>
+          </details>
+          <details>
+            <summary>What is included in a static website?</summary>
             <p>
-              I write about the technical decisions, tradeoffs and systems
-              behind the work.
+              Design, development, deployment, basic SEO setup, and a handover
+              walkthrough.
             </p>
-          </article>
+          </details>
         </div>
       </Section>
 
-      <Section
-        id="process"
-        eyebrow="How I work"
-        title="A straightforward process."
-      >
-        <div className="process-list">
-          <div className="process-step">
-            <span>01</span>
-            <div>
-              <h3>Understand the problem</h3>
-              <p>
-                Start with the business problem, users and workflow before
-                deciding what needs to be built.
-              </p>
-            </div>
-          </div>
 
-          <div className="process-step">
-            <span>02</span>
-            <div>
-              <h3>Design the solution</h3>
-              <p>
-                Define the architecture, user flow and technical approach
-                before implementation.
-              </p>
-            </div>
-          </div>
-
-          <div className="process-step">
-            <span>03</span>
-            <div>
-              <h3>Build and test</h3>
-              <p>
-                Build the system in small pieces, validate the important paths
-                and measure where performance matters.
-              </p>
-            </div>
-          </div>
-
-          <div className="process-step">
-            <span>04</span>
-            <div>
-              <h3>Ship and improve</h3>
-              <p>
-                Deploy the product, observe what needs improvement and keep the
-                system maintainable as it grows.
-              </p>
-            </div>
-          </div>
-        </div>
-      </Section>
 
       <Section
         id="experience"
@@ -169,7 +113,7 @@ export default function Page() {
       <Section
         id="contact"
         eyebrow="Let's talk"
-        title="Have a system that needs building?"
+        title="Need a fast, conversion-focused site?"
       >
         <Contact />
       </Section>
