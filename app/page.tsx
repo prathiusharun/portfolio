@@ -103,6 +103,20 @@ export default function Page() {
 
 
       <Section
+        id="about"
+        eyebrow="About"
+        title="A short introduction."
+      >
+        <p>
+          I'm Prathiush Arun, a web developer based in India. I build fast,
+          conversion-focused static websites for small businesses. I've worked
+          as a database developer at Intellive Digital, and before that in
+          business development at Brototype. I care more about whether a site
+          ships fast and converts than which framework it uses.
+        </p>
+      </Section>
+
+      <Section
         id="experience"
         eyebrow="Background"
         title="Engineering experience with a business perspective."

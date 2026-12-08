@@ -22,6 +22,9 @@ export const metadata = {
   metadataBase: new URL('https://prathiusharun.vercel.app'),
   alternates: {
     canonical: '/',
+    types: {
+      'application/rss+xml': '/rss.xml',
+    },
   },
   openGraph: {
     title: 'Prathiush Arun - Fast static websites for small businesses',

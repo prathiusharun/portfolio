@@ -11,6 +11,7 @@ export default function Hero() {
 
         <div className="nav-links">
           <a href="#work">Work</a>
+          <a href="#about">About</a>
           <Link href="/blog">Blog</Link>
           <a href="#contact">Contact</a>
           <ThemeToggle />
@@ -22,6 +23,8 @@ export default function Hero() {
 
       <div className="hero">
         <div className="hero-copy">
+          <p className="eyebrow">Prathiush Arun · Web developer</p>
+
           <h1>Fast static websites that turn visitors into customers.</h1>
 
           <p className="hero-description">

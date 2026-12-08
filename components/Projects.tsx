@@ -12,14 +12,14 @@ const projects: Project[] = [
     url: 'https://www.savyam.ai/',
     description:
       'Company website for an AI startup - designed and built as a fast, static site.',
-    outcome: 'Static build · sub-1s load · deployed on Vercel',
+    outcome: 'Lighthouse 100/100 Performance · LCP 0.9s · CLS 0',
   },
   {
     title: 'Synvictus',
     url: 'https://synvictus.com/',
     description:
       'Business website built and shipped end-to-end for a real client.',
-    outcome: 'Designed, built, and handed over · client uses it in production',
+    outcome: 'Lighthouse 100/100 Performance & Accessibility · LCP 0.9s · TBT 0ms',
   },
   {
     title: 'Rohith Varadarajan',

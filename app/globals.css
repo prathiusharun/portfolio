@@ -1881,3 +1881,31 @@ ul, ol, li {
 .nav-links a:hover {
   color: var(--color-link) !important;
 }
+
+/* ============================================
+   BLOG TOKEN BRIDGE — flips with theme
+   ============================================ */
+:root {
+  --blog-ink:        var(--color-text);
+  --blog-ink-soft:   var(--color-text-muted);
+  --blog-paper:      var(--color-bg);
+  --blog-paper-2:    var(--color-bg-soft);
+  --blog-line:       var(--color-border);
+  --blog-line-soft:  var(--color-border);
+  --blog-blue-deep:  var(--color-link);
+  --blog-blue:       var(--color-link);
+  --blog-accent:     var(--color-emerald);
+  --blog-muted:      var(--color-text-muted);
+}
+
+/* Apply blog page background + text to tokens */
+.blog-shell {
+  background-color: var(--color-bg);
+  color: var(--color-text-body);
+}
+.blog-shell a:not(.button) {
+  color: var(--color-link);
+}
+.blog-shell a:not(.button):hover {
+  color: var(--color-link-hover);
+}

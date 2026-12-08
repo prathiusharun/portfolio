@@ -23,6 +23,7 @@ export default function Footer() {
         </a>
 
         <Link href="/blog">Writing</Link>
+        <a href="/rss.xml" target="_blank" rel="noopener noreferrer">RSS</a>
       </div>
     </footer>
   )
