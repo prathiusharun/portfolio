@@ -9,7 +9,7 @@ export default function Contact() {
 
         <p>
           We&apos;ll use a short call to understand the problem and decide whether
-         I&apos;m the right personn to help.
+         I&apos;m the right person to help.
         </p>
       </div>
 

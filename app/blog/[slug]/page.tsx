@@ -55,6 +55,30 @@ export default async function PostPage({
 
   return (
     <article>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: post.title,
+            description: post.description,
+            datePublished: post.date,
+            dateModified: post.date,
+            author: {
+              '@type': 'Person',
+              name: 'Prathiush Arun',
+              url: 'https://prathiusharun.vercel.app',
+            },
+            mainEntityOfPage: {
+              '@type': 'WebPage',
+              '@id': `https://prathiusharun.vercel.app/blog/${slug}`,
+            },
+            image: 'https://prathiusharun.vercel.app/og-image.png',
+          }),
+        }}
+      />
+
       <header className="blog-container">
         <Link href="/blog" className="article-back-link">
           <span aria-hidden="true">←</span>

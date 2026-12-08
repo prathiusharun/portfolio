@@ -1,3 +1,5 @@
+import Link from 'next/link'
+
 export default function Footer() {
   return (
     <footer className="site-footer">
@@ -20,13 +22,7 @@ export default function Footer() {
           LinkedIn
         </a>
 
-        <a
-  href="https://prathiush-blog.vercel.app"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  Writing
-</a>
+        <Link href="/blog">Writing</Link>
       </div>
     </footer>
   )

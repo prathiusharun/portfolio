@@ -1,34 +1,33 @@
 import Link from 'next/link'
+import ThemeToggle from './ThemeToggle'
 
 export default function Hero() {
   return (
-    <header className="site-header">
+    <>
       <nav className="nav">
         <Link href="/" className="brand">
           Prathiush Arun
         </Link>
 
         <div className="nav-links">
-  <a href="#work">Work</a>
-  <a href="#process">How I work</a>
-  <a href="https://prathiush-blog.vercel.app/">Writing</a>
-  <Link href="/blog">Blog</Link>
-  <a href="#contact">Contact</a>
-</div>
+          <a href="#work">Work</a>
+          <Link href="/blog">Blog</Link>
+          <a href="#contact">Contact</a>
+          <ThemeToggle />
+        </div>
       </nav>
+
+      <header className="site-header">
+      
 
       <div className="hero">
         <div className="hero-copy">
-          <p className="eyebrow">Full-stack engineer · Kerala, India</p>
-
-          <h1>
-            I build web systems that turn visitors into customers.
-          </h1>
+          <h1>Fast static websites that turn visitors into customers.</h1>
 
           <p className="hero-description">
-            I design and build booking flows, dashboards, automation and
-            full-stack web applications for businesses that need more than a
-            brochure website.
+            I design and build fast, conversion-focused static websites for
+            small businesses. Live client work, sub-second load times, and code
+            you can inspect.
           </p>
 
           <div className="hero-actions">
@@ -41,18 +40,13 @@ export default function Hero() {
               Book a call
             </a>
 
-            <a href="#work" className="button button-secondary">
-              See the work
+            <a href="#contact" className="button button-secondary">
+              Get a free 15-min site review
             </a>
           </div>
         </div>
-
-        <div className="hero-note">
-          <p>
-            Next.js · TypeScript · Node.js · PostgreSQL
-          </p>
-        </div>
       </div>
-    </header>
+      </header>
+    </>
   )
 }

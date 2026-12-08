@@ -1,76 +1,54 @@
-const projects = [
+type Project = {
+  title: string
+  url: string
+  description: string
+  outcome: string
+  note?: string
+}
+
+const projects: Project[] = [
   {
-    number: '01',
-    title: 'Job Tracker',
+    title: 'Savyam AI',
+    url: 'https://www.savyam.ai/',
     description:
-      'A full-stack application for managing job applications, status changes and hiring activity in one place.',
-    detail:
-      'Built with Next.js, NextAuth, Prisma and PostgreSQL. Key decisions included Server Actions instead of unnecessary API routes, database sessions for immediate invalidation, centralized route protection and a single Prisma groupBy query for dashboard statistics.',
-    result: '100 desktop · 99 mobile PageSpeed',
-    live: 'https://job-tracker-henna-gamma.vercel.app/',
-    github: 'https://github.com/prathiusharun/job-tracker',
-    tags: ['Next.js 16', 'PostgreSQL', 'Prisma', 'NextAuth'],
+      'Company website for an AI startup - designed and built as a fast, static site.',
+    outcome: 'Static build · sub-1s load · deployed on Vercel',
   },
   {
-    number: '02',
-    title: 'Weather App',
+    title: 'Synvictus',
+    url: 'https://synvictus.com/',
     description:
-      'A weather application designed around minimizing unnecessary API and database work while keeping data fresh.',
-    detail:
-      'Uses a cache-first architecture with memory caching, conditional database writes and ISR. The result was fast rendering with no layout shift and significantly less unnecessary external data fetching.',
-    result: '0.2s FCP · 0.4s LCP · zero layout shift',
-    live: 'https://weather-app-zeta-ten-59.vercel.app/',
-    github: 'https://github.com/prathiusharun/Weather-app',
-    tags: ['React', 'Caching', 'ISR', 'Performance'],
+      'Business website built and shipped end-to-end for a real client.',
+    outcome: 'Designed, built, and handed over · client uses it in production',
+  },
+  {
+    title: 'Rohith Varadarajan',
+    url: 'https://rohithvaradarajan.com/',
+    description: 'Personal site designed and built, handed over to the client.',
+    outcome: 'Original design · since updated by client',
+    note: 'Design has since been changed by the client after handover.',
   },
 ]
 
 export default function Projects() {
   return (
-    <div className="project-list">
+    <div className="project-grid">
       {projects.map((project) => (
-        <article className="project" key={project.title}>
-          <div className="project-meta">
-            <span>{project.number}</span>
-            <span>{project.result}</span>
-          </div>
-
-          <div className="project-main">
-            <h3>{project.title}</h3>
-
-            <p className="project-description">
-              {project.description}
-            </p>
-
-            <p className="project-detail">
-              {project.detail}
-            </p>
-
-            <div className="project-tags">
-              {project.tags.map((tag) => (
-                <span key={tag}>{tag}</span>
-              ))}
-            </div>
-
-            <div className="project-links">
-              <a
-                href={project.live}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Live demo ↗
-              </a>
-
-              <a
-                href={project.github}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Source code ↗
-              </a>
-            </div>
-          </div>
-        </article>
+        <a
+          key={project.title}
+          href={project.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="project-card"
+        >
+          <h3>{project.title}</h3>
+          <p>{project.description}</p>
+          <p className="project-outcome">{project.outcome}</p>
+          {project.note && <small className="project-note">{project.note}</small>}
+          <span className="project-link">
+            Visit site <span aria-hidden="true">→</span>
+          </span>
+        </a>
       ))}
     </div>
   )

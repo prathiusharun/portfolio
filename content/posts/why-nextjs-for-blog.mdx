@@ -1,6 +1,6 @@
 ---
 title: "Why I Chose Next.js for My Blog (And Why You Might Too)"
-description: "After evaluating Astro, Gatsby, and plain HTML — here's why Next.js App Router won for a developer blog in 2024."
+description: "After evaluating Astro, Gatsby, and plain HTML - here's why Next.js App Router won for a developer blog in 2024."
 date: "2024-08-15"
 tags: ["Next.js", "React", "architecture"]
 ---
@@ -11,18 +11,18 @@ When you're building a personal blog as a developer, you face a deceptively hard
 
 I spent a weekend seriously evaluating three options:
 
-- **Astro** — blazing fast, islands architecture, great DX
-- **Gatsby** — battle-tested, rich plugin ecosystem, but feels heavy
-- **Next.js 14 App Router** — familiar React, RSC, edge-ready
+- **Astro** - blazing fast, islands architecture, great DX
+- **Gatsby** - battle-tested, rich plugin ecosystem, but feels heavy
+- **Next.js 14 App Router** - familiar React, RSC, edge-ready
 
 ## Why Next.js Won
 
 ### Server Components are a superpower
 
-With React Server Components, my MDX parsing, file-system reads, and frontmatter extraction all happen **at build time on the server** — zero JavaScript sent to the client for those operations. The result: a blog that feels instant.
+With React Server Components, my MDX parsing, file-system reads, and frontmatter extraction all happen **at build time on the server** - zero JavaScript sent to the client for those operations. The result: a blog that feels instant.
 
 ```typescript
-// This runs only on the server — never ships to the browser
+// This runs only on the server - never ships to the browser
 export async function getAllPosts(): Promise<Post[]> {
   const slugs = getPostSlugs()
   return slugs
@@ -38,11 +38,11 @@ Next.js 14 produces a minimal standalone output that copies only what it needs i
 
 ### The ecosystem depth matters
 
-When I eventually add comments, search, or a newsletter — there are battle-tested solutions that integrate cleanly with Next.js. With Astro, I'd be piecing things together more manually.
+When I eventually add comments, search, or a newsletter - there are battle-tested solutions that integrate cleanly with Next.js. With Astro, I'd be piecing things together more manually.
 
 ## The Trade-off I Accepted
 
-Next.js is more opinionated and has more client-side JavaScript than Astro for a static blog. For a pure content site, Astro wins on raw performance metrics. But I'm a React developer — my blog is also a portfolio of my thinking. Using what I know deeply matters.
+Next.js is more opinionated and has more client-side JavaScript than Astro for a static blog. For a pure content site, Astro wins on raw performance metrics. But I'm a React developer - my blog is also a portfolio of my thinking. Using what I know deeply matters.
 
 ## Final Verdict
 
